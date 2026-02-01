@@ -13,7 +13,7 @@
     "@krono/ui": "workspace:*",
     "mintlify": "^4.2.237",
     "react": "19.2.3",
-    "react-dom": "19.2.3"
+    "react-dom": "19.2.4"
   },
   "devDependencies": {
     "@biomejs/biome": "2.3.8",
